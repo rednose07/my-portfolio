@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rameet Kumar – Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <span class="logo">rameet<span class="grad">.dev</span></span>
+    <nav class="pill" aria-label="Sections">
+      <a href="#work">Work</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="bento">
+      <div class="card name">
+        <img class="avatar" src="images/profile.jpg" alt="Portrait of Rameet Kumar" width="112" height="112">
+        <span class="eyebrow"><i class="dot"></i>Patna, Bihar · B.Tech CSE ’27</span>
+        <h1>Hi, I’m <span class="grad">Rameet Kumar</span></h1>
+        <p class="lead">Computer science student who builds websites and is learning how software works underneath.</p>
+        <a class="btn p" href="#contact">Get in touch</a><a class="btn s" href="https://github.com/rednose07">GitHub</a>
+      </div>
+      <div class="card code" aria-label="Short profile written as Python code"><pre><span class="c"># about_me.py</span>
+rameet = {
+ <span class="s">"college"</span>: <span class="s">"GEC Sheikhpura"</span>,
+ <span class="s">"degree"</span>: <span class="s">"B.Tech CSE"</span>,
+ <span class="s">"grad"</span>: <span class="k">2027</span>,
+ <span class="s">"langs"</span>: [<span class="s">"C"</span>, <span class="s">"C++"</span>,
+   <span class="s">"Python"</span>, <span class="s">"Java"</span>],
+ <span class="s">"web"</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>,
+   <span class="s">"JS"</span>],
+}</pre></div>
+      <div class="card stat"><b class="grad">7.81</b><span>CGPA, B.Tech CSE</span></div>
+      <div class="card stat"><b class="grad">11</b><span>Certificates earned</span></div>
+      <div class="card stat"><b class="grad">3</b><span>Internships</span></div>
+    </div>
+
+    <section id="work" class="rv">
+      <span class="kicker">Experience</span><h2>Work and projects</h2>
+      <div class="grid g3">
+        <div class="card"><span class="when">Mar – May 2026</span><h3>Python Programming Intern</h3><p>Codtech IT Solutions. Six-week internship, completed successfully.</p><div class="tags"><span>Python</span></div><button class="cvb" type="button" data-cert="codtech">View certificate →</button></div>
+        <div class="card"><span class="when">Jun 2025</span><h3>Web Development Intern</h3><p>Skill Internship. Four weeks online, scored 99% in the final assessment and named a top performer.</p><div class="tags"><span>Web development</span></div><button class="cvb" type="button" data-cert="skill">View certificate →</button></div>
+        <div class="card"><span class="when">Internship</span><h3>Web Development Intern</h3><p>ApexPlanet Pvt. Ltd. Task work is on GitHub.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="lnk" href="https://github.com/rednose07/ApexPlanet-Tasks">View tasks →</a></div>
+      </div>
+      <div class="grid g2" style="margin-top:14px">
+        <div class="card"><span class="when">Project</span><h3>E-Commerce Website</h3><p>An online shop front end with product pages.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        <div class="card"><span class="when">Project</span><h3>To-Do List Web App</h3><p>Add, finish and remove tasks in the browser.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+      </div>
+    </section>
+
+    <section id="skills" class="rv">
+      <span class="kicker">Toolbox</span><h2>Skills</h2>
+      <div class="grid g3">
+        <div class="card"><h3>Languages</h3><div class="tags"><span>C</span><span>C++</span><span>Python</span><span>Java</span><span>PHP</span></div></div>
+        <div class="card"><h3>Web and data</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span><span>PostgreSQL</span></div></div>
+        <div class="card"><h3>Computer science</h3><div class="tags"><span>DSA</span><span>OS</span><span>DBMS</span><span>OOP</span><span>System design</span></div></div>
+      </div>
+    </section>
+
+    <section id="certificates" class="rv">
+      <span class="kicker">Learning</span><h2>Certificates</h2>
+      <div class="grid g2">
+        <div class="card cert"><h3>Programming languages</h3><ul>
+          <li><button class="cv" type="button" data-cert="tutedude" aria-label="View Python course certificate"><div>Python course<small>Tutedude</small></div><time>Oct 2026</time></button></li>
+          <li><button class="cv" type="button" data-cert="java" aria-label="View Java certificate"><div>Java<small>IIT Bombay Spoken Tutorial</small></div><time>Dec 2025</time></button></li>
+          <li><button class="cv" type="button" data-cert="cpp" aria-label="View C++ certificate"><div>C++<small>IIT Bombay Spoken Tutorial</small></div><time>May 2025</time></button></li>
+          <li><button class="cv" type="button" data-cert="py343" aria-label="View Python 3.4.3 certificate"><div>Python 3.4.3<small>IIT Bombay Spoken Tutorial</small></div><time>Apr 2024</time></button></li></ul></div>
+        <div class="card cert"><h3>Python for automation and ML</h3><ul>
+          <li><button class="cv" type="button" data-cert="automation" aria-label="View Python for Automation certificate"><div>Python for Automation<small>IIT Bombay Spoken Tutorial</small></div><time>Dec 2026</time></button></li>
+          <li><button class="cv" type="button" data-cert="ml" aria-label="View Python for Machine Learning certificate"><div>Python for Machine Learning<small>IIT Bombay Spoken Tutorial</small></div><time>May 2026</time></button></li></ul></div>
+        <div class="card cert"><h3>Databases and web</h3><ul>
+          <li><button class="cv" type="button" data-cert="php" aria-label="View PHP and MySQL certificate"><div>PHP and MySQL<small>IIT Bombay Spoken Tutorial</small></div><time>Dec 2026</time></button></li>
+          <li><button class="cv" type="button" data-cert="postgres" aria-label="View RDBMS PostgreSQL certificate"><div>RDBMS PostgreSQL<small>IIT Bombay Spoken Tutorial</small></div><time>Dec 2026</time></button></li></ul></div>
+        <div class="card cert"><h3>Cyber security</h3><ul>
+          <li><button class="cv" type="button" data-cert="cyber" aria-label="View Summer Entrepreneurship II certificate"><div>Summer Entrepreneurship–II<small>Edulogy Institute, six-week program</small></div><time>May 2026</time></button></li></ul></div>
+        <div class="card cert"><h3>Research and finance</h3><ul>
+          <li><button class="cv" type="button" data-cert="research" aria-label="View Research Writing Workshop certificate"><div>Research Writing Workshop<small>GateMate</small></div><time>Apr 2026</time></button></li>
+          <li><button class="cv" type="button" data-cert="nism" aria-label="View National Financial Literacy Quiz certificate"><div>National Financial Literacy Quiz<small>NISM and SEBI, college round</small></div><time>2026</time></button></li></ul></div>
+      </div>
+    </section>
+
+    <section id="education" class="rv">
+      <span class="kicker">Background</span><h2>Education</h2>
+      <div class="grid g3">
+        <div class="card"><span class="when">2023 – 2027</span><h3>B.Tech, CSE</h3><p>Government Engineering College, Sheikhpura. CGPA 7.81.</p></div>
+        <div class="card"><span class="when">2021 – 2022</span><h3>Class XII</h3><p>Central Board of Secondary Education (CBSE). 76.4%.</p></div>
+        <div class="card"><span class="when">2019 – 2020</span><h3>Class X</h3><p>Central Board of Secondary Education (CBSE). 85.2%.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="rv">
+      <div class="card contact">
+        <span class="kicker">Contact</span><h2>Let’s talk</h2>
+        <a class="big grad" href="mailto:rameet0003@gmail.com">rameet0003@gmail.com</a>
+        <div class="row"><a class="btn s" href="https://www.linkedin.com/in/rameet-kumar-1a40862b9">LinkedIn</a><a class="btn s" href="https://github.com/rednose07">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Rameet Kumar · Patna, Bihar, India</footer>
+</div>
+<div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-label="Certificate preview"><div class="lbi"><button id="lbx" type="button" aria-label="Close">×</button><img id="lbimg" alt=""><p id="lbcap"></p></div></div>
+<script src="script.js"></script>
+</body>
+</html>
